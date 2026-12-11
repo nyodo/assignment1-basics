@@ -1,0 +1,38 @@
+{
+  "dataset": "roneneldan/TinyStories/TinyStoriesV2-GPT4-train.txt",
+  "dataset_bytes": 2227753162,
+  "dataset_sha256": "6418d412de72888f52b5142c761ac21a582f7d1166f0bfbdb5f03ccfdec90443",
+  "vocab_size": 10000,
+  "merge_count": 9743,
+  "special_tokens": [
+    "<|endoftext|>"
+  ],
+  "pretokenization_workers": 6,
+  "distinct_pretokens": 59933,
+  "training_seconds": 38.839,
+  "pretokenization_seconds": 37.717,
+  "index_and_merge_seconds": 1.123,
+  "sampled_process_tree_peak_pss_mib": 1333.71,
+  "memory_sampling_interval_seconds": 0.5,
+  "python": "3.14.6",
+  "regex": "2026.3.32",
+  "byte_serialization": "hexadecimal",
+  "longest_token_bytes": 15,
+  "longest_tokens": [
+    {
+      "id": 7160,
+      "hex": "206163636f6d706c6973686d656e74",
+      "text": " accomplishment"
+    },
+    {
+      "id": 9143,
+      "hex": "206469736170706f696e746d656e74",
+      "text": " disappointment"
+    },
+    {
+      "id": 9379,
+      "hex": "20726573706f6e736962696c697479",
+      "text": " responsibility"
+    }
+  ]
+}

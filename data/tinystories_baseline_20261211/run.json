@@ -1,0 +1,32 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4070",
+  "torch": "2.11.0+cu128",
+  "matmul_precision": "high",
+  "seed": 336,
+  "token_budget": 10485760,
+  "arguments": {
+    "train_data": "../datasets/tinystories_bpe_10k/train.bin",
+    "val_data": "../datasets/tinystories_bpe_10k/val.bin",
+    "checkpoint_out": "data/tinystories_baseline_20261211/checkpoint.pt",
+    "resume_from": null,
+    "device": "cuda",
+    "vocab_size": 10000,
+    "context_length": 256,
+    "d_model": 512,
+    "num_layers": 4,
+    "num_heads": 16,
+    "d_ff": 1344,
+    "rope_theta": 10000.0,
+    "batch_size": 32,
+    "max_steps": 1280,
+    "warmup_steps": 64,
+    "max_lr": 0.0003,
+    "min_lr": 3e-05,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "eval_every": 128,
+    "num_eval_batches": 8,
+    "save_every": 320,
+    "log_path": "data/tinystories_baseline_20261211/metrics.csv"
+  }
+}

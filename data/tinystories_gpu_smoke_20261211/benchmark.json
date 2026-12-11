@@ -1,0 +1,35 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4070",
+  "torch": "2.11.0+cu128",
+  "seed": 336,
+  "runs": [
+    {
+      "batch_size": 4,
+      "steps": 24,
+      "context_length": 256,
+      "mean_step_ms_from_step_6_to_24": 26.689051388883755,
+      "train_tokens_per_second_including_periodic_eval": 38367.79303540574,
+      "peak_allocated_mib": 768.2490234375,
+      "peak_reserved_mib": 806.0,
+      "elapsed_seconds_including_checkpoint": 3.4553796200000306,
+      "first_logged_val_loss": 8.383539199829102,
+      "last_val_loss": 6.9113850593566895,
+      "log_path": "data/tinystories_gpu_smoke_20261211/cuda-b4.csv",
+      "checkpoint_path": "data/tinystories_gpu_smoke_20261211/cuda-b4.pt"
+    },
+    {
+      "batch_size": 8,
+      "steps": 24,
+      "context_length": 256,
+      "mean_step_ms_from_step_6_to_24": 48.31495438888093,
+      "train_tokens_per_second_including_periodic_eval": 42388.5322030092,
+      "peak_allocated_mib": 1233.0693359375,
+      "peak_reserved_mib": 1392.0,
+      "elapsed_seconds_including_checkpoint": 1.5434441930001412,
+      "first_logged_val_loss": 8.300699234008789,
+      "last_val_loss": 6.7631330490112305,
+      "log_path": "data/tinystories_gpu_smoke_20261211/cuda-b8.csv",
+      "checkpoint_path": "data/tinystories_gpu_smoke_20261211/cuda-b8.pt"
+    }
+  ]
+}

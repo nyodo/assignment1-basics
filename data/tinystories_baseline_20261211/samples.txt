@@ -1,0 +1,14 @@
+Temperature: 0.8; top-p: 0.9; max new tokens: 256
+
+Prompt: Once upon a time, there was a little girl named Lily.
+Seed: 336; generated tokens: 145
+
+Once upon a time, there was a little girl named Lily. Lily loved to play outside with her friends. One day, she saw a big, shiny rock on the ground. It was a long stick, and it was very big. Lily wanted to play with it.
+Lily looked at the rock and thought it would be fun to play with. But the rock did not see the rock. The rock went up and down, and Lily felt sad. She wanted to find the rock and not eat the rock.
+Lily took a big bite and said, "Thank you, little yellow fish!" The fish said, "You're welcome, Lily!" The fish was happy and they played with the rock all day. Lily was not happy anymore, and they all became friends.
+
+Prompt: One day, a little dog found a red ball.
+Seed: 337; generated tokens: 96
+
+One day, a little dog found a red ball. The dog was very happy and wanted to play with it. The dog said, "Hi, dog! I can help you play with the ball. I want to play with you." The dog and the dog played all day. They had a lot of fun.
+After playing, the ball went to the park. The dog and the dog played with the ball. They laughed and had a lot of fun. The dog learned that even a new ball was not all.

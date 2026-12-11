@@ -1,0 +1,11 @@
+{
+  "steps": 1280,
+  "tokens_processed": 10485760,
+  "elapsed_seconds": 199.42813850999983,
+  "tokens_per_second": 52579.1399265065,
+  "peak_allocated_mib": 4089.3349609375,
+  "peak_reserved_mib": 4350.0,
+  "first_logged_val_loss": 3.7475987374782562,
+  "last_val_loss": 2.3937124013900757,
+  "best_val_loss": 2.3937124013900757
+}

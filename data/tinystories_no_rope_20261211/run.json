@@ -1,0 +1,33 @@
+{
+  "arguments": {
+    "train_data": "../datasets/tinystories_bpe_10k/train.bin",
+    "val_data": "../datasets/tinystories_bpe_10k/val.bin",
+    "checkpoint_out": "data/tinystories_no_rope_20261211/checkpoint.pt",
+    "resume_from": null,
+    "device": "cuda",
+    "vocab_size": 10000,
+    "context_length": 256,
+    "d_model": 512,
+    "num_layers": 4,
+    "num_heads": 16,
+    "d_ff": 1344,
+    "rope_theta": null,
+    "batch_size": 16,
+    "max_steps": 2560,
+    "warmup_steps": 64,
+    "max_lr": 0.001,
+    "min_lr": 0.0001,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "eval_every": 256,
+    "num_eval_batches": 16,
+    "save_every": 2560,
+    "log_path": "data/tinystories_no_rope_20261211/metrics.csv"
+  },
+  "seed": 336,
+  "validation_seed": 7101,
+  "schedule_horizon": 10000,
+  "token_budget": 10485760,
+  "matmul_precision": "high",
+  "reference": "data/tinystories_tuned_20261211"
+}
