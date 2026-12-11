@@ -1,5 +1,23 @@
 # CS336 Spring 2025 Assignment 1: Basics
 
+## Try the trained TinyStories model
+
+This 22.7M-parameter Transformer continues English story prompts. It was trained on 541M TinyStories tokens. The tokenizer and model configuration are included in the repository. With `git`, `curl`, and `uv` installed, run the following on a CPU:
+
+```sh
+git clone https://github.com/nyodo/assignment1-basics.git
+cd assignment1-basics
+curl -fL --retry 3 -o data/tinystories_full_20261211/tinystories-22m.pt \
+  https://github.com/nyodo/assignment1-basics/releases/download/tinystories-22m-v1/tinystories-22m.pt
+OMP_NUM_THREADS=2 uv run python -m cs336_basics.generate \
+  --checkpoint data/tinystories_full_20261211/tinystories-22m.pt \
+  --prompt "Mia lost her red ball. She looked under the bed, but" --max-new-tokens 128
+```
+
+Download the weights once (86.6 MiB), then rerun the last command with your own prompt. For a CUDA-enabled PyTorch installation, add `--device cuda`. The [release](https://github.com/nyodo/assignment1-basics/releases/tag/tinystories-22m-v1) includes the checkpoint's SHA-256 checksum.
+
+## Assignment
+
 For a full description of the assignment, see the assignment handout at
 [cs336_assignment1_basics.pdf](./cs336_assignment1_basics.pdf)
 
